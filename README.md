@@ -9,7 +9,9 @@ These are also used in training provided by Alan Richardson (Evil Tester).
 
 ## Legacy status and migration
 
-This project is now a legacy distribution. The actively maintained static apps, tools, and games have moved to [testpages.eviltester.com](https://testpages.eviltester.com/), with the source work now in the sibling `../testpages` project.
+This project is now a legacy distribution. The actively maintained static apps, tools, and games have moved to [testpages.eviltester.com](https://testpages.eviltester.com/), with the current source maintained in the [Test Pages repository](https://github.com/eviltester/testpages).
+
+The collections previously listed as **Buggy Apps** and **Buggy Games** are now included in Test Pages. Use the hosted sections below and the Test Pages repository for their current versions.
 
 For a route-by-route mapping from the old GitHub Pages URLs to the new Test Pages URLs, see [MIGRATED_URLS.md](MIGRATED_URLS.md).
 
